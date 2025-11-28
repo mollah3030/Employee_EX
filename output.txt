@@ -1,0 +1,4 @@
+Alice's salary: 3500.0
+Bob's salary: 1600.0
+Charlie's salary: 3100.0
+Diana's salary: 1110.0
